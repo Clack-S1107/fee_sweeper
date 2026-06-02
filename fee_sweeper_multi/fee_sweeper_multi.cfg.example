@@ -1,0 +1,44 @@
+{
+  "rpc_urls": [
+    "https://api.mainnet-beta.solana.com"
+  ],
+
+  "usdc_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+  "jupiter_quote_url": "https://api.jup.ag/swap/v1/quote",
+  "jupiter_swap_url": "https://api.jup.ag/swap/v1/swap",
+  "jupiter_api_key": "",
+  "slippage_bps": 50,
+
+  "interval": "1m",
+  "lock_file": "/tmp/fee_sweeper_multi.lock",
+  "confirm_timeout": "75s",
+  "max_retries": 3,
+  "retry_backoff": "2s",
+  "workers": 3,
+
+  "alert_webhook_url": "",
+  "alert_timeout": "3s",
+
+  "dingtalk_webhook_url": "",
+  "lark_webhook_url": "",
+
+  "accounts": [
+    {
+      "name": "fee-01",
+      "fee_account": "REPLACE_WITH_FEE_ACCOUNT_PUBKEY",
+      "fee_privkey_file": "/home/ubuntu/keys/fee-01.priv.base58",
+
+      "destination": "REPLACE_WITH_SAFE_WALLET_PUBKEY",
+      "allowed_destinations": [
+        "REPLACE_WITH_SAFE_WALLET_PUBKEY"
+      ],
+
+      "trigger_sol": 55,
+      "target_sol": 5,
+      "fee_buffer_sol": 0.002,
+      "min_transfer_sol": 45,
+      "max_per_run_sol": 300
+    }
+  ]
+}
+

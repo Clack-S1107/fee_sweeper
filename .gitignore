@@ -1,0 +1,13 @@
+/fee_sweeper_multi/fee_sweeper_multi
+/fee_sweeper_standalone/fee_sweeper
+*.exe
+
+fee_sweeper.cfg
+fee_sweeper_multi.cfg
+*.priv
+*.priv.base58
+keys/
+.env
+.env.*
+
+vendor/

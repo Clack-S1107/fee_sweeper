@@ -1,0 +1,38 @@
+{
+  "rpc_urls": [
+    "http://127.0.0.1:8546"
+  ],
+
+  "name": "blockrazor",
+  "fee_account": "",
+
+  "destination": "2Y2ouiDtnPXNEdgjwQEyWN2eCRkA32NLjjDyctWzSt4y",
+  "allowed_destinations": [
+    "2Y2ouiDtnPXNEdgjwQEyWN2eCRkA32NLjjDyctWzSt4y"
+  ],
+
+  "trigger_sol": 5,
+  "target_sol": 0.2,
+  "fee_buffer_sol": 0.02,
+  "min_transfer_sol": 3,
+  "max_per_run_sol": 200,
+
+  "usdc_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+  "jupiter_quote_url": "https://api.jup.ag/swap/v1/quote",
+  "jupiter_swap_url": "https://api.jup.ag/swap/v1/swap",
+  "jupiter_api_key": "",
+  "slippage_bps": 50,
+
+  "interval": "30m",
+  "lock_file": "/tmp/fee_sweeper_blockrazor.lock",
+  "confirm_timeout": "35s",
+  "max_retries": 3,
+  "retry_backoff": "3s",
+
+  "alert_webhook_url": "",
+  "alert_timeout": "3s",
+
+  "dingtalk_webhook_url": "",
+  "lark_webhook_url": ""
+}
+

@@ -1,0 +1,7 @@
+/fee_sweeper_multi
+fee_sweeper_multi.cfg
+*.priv
+*.priv.base58
+keys/
+.env
+.env.*
