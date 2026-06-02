@@ -1,5 +1,6 @@
 /fee_sweeper_multi/fee_sweeper_multi
 /fee_sweeper_standalone/fee_sweeper
+/fee_sweeper_standalone/fee_sweeper_standalone*
 *.exe
 
 fee_sweeper.cfg
@@ -11,3 +12,6 @@ keys/
 .env.*
 
 vendor/
+
+/fee_sweeper_standalone/fee_sweeper_standalone*
+
